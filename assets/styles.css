@@ -8,7 +8,7 @@ body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica
 .brand{font-weight:800;padding:14px 8px;display:inline-block}
 .site-nav{display:flex;gap:12px}
 .site-nav a{display:inline-block;padding:12px 10px;color:#10243a;text-decoration:none;font-weight:600}
-.site-nav a:hover{background:rgba(16,36,58,0.04);border-radius:8px}
+.site-nav a:hover{background:rgba(16,36,58,0.04);border-radius:8px;text-decoration:none}
 .nav-toggle{display:none;background:transparent;border:0;font-size:20px;padding:12px}
 
 
@@ -19,7 +19,7 @@ body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica
 .muted{color:#526069}
 .actions{margin-top:14px}
 .btn{background:#0ea5a4;color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;margin-right:8px}
-.btn.ghost{background:transparent;border:1px solid rgba(11,17,32,0.06);color:#10243a}
+.btn.ghost{background:transparent;border:1px solid rgba(11,17,32,0.06);color:#10243a;text-decoration:none}
 .hero-right{display:flex;flex-direction:column;align-items:center;gap:12px}
 .avatar{width:100%;height:auto;border-radius:10px;max-width:360px}
 .profile-meta{background:white;padding:12px;border-radius:10px;width:100%;text-align:center;box-shadow:0 6px 18px rgba(16,36,58,0.06)}
@@ -34,6 +34,7 @@ body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica
 .project-card img{width:100%;border-radius:8px}
 .project-actions{margin-top:8px}
 .link{color:#0ea5a4;text-decoration:none;font-weight:700}
+.link:hover{text-decoration:none}
 
 
 /* Skills */
@@ -61,8 +62,6 @@ body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica
 .site-nav.show{display:flex}
 .nav-toggle{display:inline-block}
 }
-
-
 
 
 /* Small utilities */
@@ -95,8 +94,9 @@ body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica
 }
 
 .contact-card a:hover {
-  text-decoration: underline;
+  text-decoration: none;
 }
+
 html, body {
   height: 100%;
   margin: 0;
@@ -110,6 +110,7 @@ body {
 main {
   flex: 1;
 }
+
 /* Make skills section full width */
 .container-card {
   width: 100%;
@@ -120,7 +121,7 @@ main {
 /* Landscape full-width row layout */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr); /* 4 landscape cards in a row */
+  grid-template-columns: repeat(4, 1fr);
   gap: 28px;
   width: 100%;
 }
