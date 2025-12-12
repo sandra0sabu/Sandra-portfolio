@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sandra Sabu— Home</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a href="index.html" class="brand">Sandra</a>
+<button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+<nav class="site-nav" id="site-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="skills.html">Skills</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+
+<main class="container">
+<section class="hero">
+<div class="hero-left">
+<h1>Hi — I'm <span class="accent">Sandra Sabu</span></h1>
+<p class="muted"> A passionate BTech CSE student skilled in web development, cloud, and real-time projects. Focused on building impactful solutions and growing as a developer.</p>
+<div class="actions">
+<a class="btn" href="projects.html">See my work</a>
+<a class="btn ghost" href="contact.html">Contact me</a>
+</div>
+</div>
+<aside class="hero-right">
+<img src="photo.jpeg" alt="Your photo" class="avatar">
+<div class="profile-meta">
+<strong>Sandra</strong>
+<div class="muted small">Web Developer </div>
+</div>
+</aside>
+</section>
+
+
+<section class="featured container-card">
+<h2>Featured Project</h2>
+<p class="muted">This project highlights my ability to build clean, functional, and user-focused applications. It reflects my growth as a developer and my commitment to turning ideas into real solutions.</p>
+<a class="link" href="projects.html">View projects →</a>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">© <span id="year"></span> Sandra </div>
+</footer>
+
+
+<script src="assets/script.js"></script>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
